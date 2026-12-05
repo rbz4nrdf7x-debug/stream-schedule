@@ -1,16 +1,6 @@
 {
- "generated_at": "2026-12-05T10:04-05:00",
+ "generated_at": "2026-12-05T13:05-05:00",
  "items": [
-  {
-   "end": "2026-12-05T13:00-05:00",
-   "id": "joint-20261205T1700Z",
-   "new_start": null,
-   "note": "",
-   "start": "2026-12-05T12:00-05:00",
-   "status": "scheduled",
-   "streamer": "joint",
-   "tz": "America/New_York"
-  },
   {
    "end": "2026-12-07T10:00-05:00",
    "id": "joint-20261207T1400Z",
