@@ -1,13 +1,13 @@
 {
  "current": null,
- "generated_at": "2026-12-11T03:01-05:00",
+ "generated_at": "2026-12-11T06:51-05:00",
  "live": false,
  "next": {
-  "end": "2026-12-11T10:00-05:00",
-  "id": "joint-20261211T1400Z",
+  "end": "2026-12-11T09:30-05:00",
+  "id": "joint-20261211T1330Z",
   "new_start": null,
   "note": "",
-  "start": "2026-12-11T09:00-05:00",
+  "start": "2026-12-11T08:30-05:00",
   "status": "scheduled",
   "streamer": "joint",
   "tz": "America/New_York"
